@@ -22,3 +22,7 @@ Para passar os dados de um dispositivo para outro, usa **Exportar cópia (JSON)*
 3. O painel fica disponível em `https://<utilizador>.github.io/<repositório>/`.
 
 Ficheiro único, sem dependências além das fontes Google Fonts.
+
+## Privacidade
+
+Nada do que crias é enviado para servidores: os dados ficam no teu browser. Política de privacidade: <https://dferreiramarques.github.io/rotina/privacy.html>
